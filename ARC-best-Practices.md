@@ -72,6 +72,9 @@ This command is useful for figuring out the Max Wall time (MaxWall) for each par
 This command lists the number of nodes allocated for each partition. 
 
 
+***
+
+
 ## Job execution guidelines
 
 ## Interactive jobs
@@ -79,22 +82,26 @@ This command lists the number of nodes allocated for each partition.
 To avoid arc login node from being over loaded, any CPU intensive jobs must be either submitted tot he cluster or an interactive node should be requested. Please request an interactive node using 
 [salloc command](https://rcs.ucalgary.ca/Running_jobs#Interactive_jobs)
 
-An few examples of salloc command are as follows
-
-salloc --time 5:00:00 --partition cpu2019 -n 8 --mem 38G
-
-salloc --time 5:00:00 --partition cpu2017-bf05,cpu2019-bf05,cpu2021-bf24,cpu2019,cpu2021,cpu2022,cpu2013,bigmem,synergy -n 14 --mem 60G
+An few examples of salloc command are as follows:
 
 
-Parameters:
+`salloc --time 5:00:00  -n 8 `
 
---time – The amount of time to allocate for the salloc command. Maximum is 5 hours (i.e. 5:00:00)
+`salloc --time 5:00:00 --partition cpu2019 -n 8 --mem 38G`
 
---partition – The slurm partitions to allocate for the salloc command provided as a list delimited by commas “,”.
+`salloc --time 5:00:00 --partition cpu2017-bf05,cpu2019-bf05,cpu2021-bf24,cpu2019,cpu2021,cpu2022,cpu2013,bigmem,synergy -n 14 --mem 60G`
 
--n threads
 
---mem – The memory in RAM to allocate for the salloc command.
+_Parameters:_
+
+**--time** – The amount of time to allocate for the salloc command. Maximum is 5 hours (i.e. 5:00:00)
+
+**--partition** – The slurm partitions to allocate for the salloc command provided as a list delimited by commas “,”.
+
+**-n** threads
+
+**--mem ** – The memory in RAM to allocate for the salloc command.
+
 
 ## Job submission
 
@@ -102,7 +109,6 @@ Running a slurm job script file.
 sbatch < slurm_batch_file.sh
 
 ## Batch jobs
-
 
 Job arrays
 
