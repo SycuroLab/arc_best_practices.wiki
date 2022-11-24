@@ -60,10 +60,6 @@ Node specifications per partition:
 
 This command is useful for figuring out the Max Wall time (MaxWall) for each partition.
 
-output:
-
-
-
 
 
 ### `arc.jobs`
@@ -76,10 +72,14 @@ output:
 This command lists the number of nodes allocated for each partition. 
 
 
+## Job execution guidelines
 
 ## Interactive jobs
 
-Commands
+To avoid arc login node from being over loaded, any CPU intensive jobs must be either submitted tot he cluster or an interactive node should be requested. Please request an interactive node using 
+[salloc command](https://rcs.ucalgary.ca/Running_jobs#Interactive_jobs)
+
+An few examples of salloc command are as follows
 
 salloc --time 5:00:00 --partition cpu2019 -n 8 --mem 38G
 
