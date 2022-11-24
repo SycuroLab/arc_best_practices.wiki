@@ -1,0 +1,1 @@
+This wiki will outline best practices for working on projects.
