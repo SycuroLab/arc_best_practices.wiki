@@ -181,12 +181,16 @@ Useful examples:
 
 singularity run -H $HOME -B /work:/work -B /bulk:/bulk /global/software/singularity/images/software/alphafold_2.0.0.sif --fasta_paths /work/sycuro_lab/kevin/dominant_lactobacillus_genomes/L_iners_pullulanase_blastn/lactobacillus_iners_GCF_000179995.1_LEAF_3008A-a_pula.fasta --output_dir /work/sycuro_lab/kevin/dominant_lactobacillus_genomes/alphafold_results
 
-(base) [kevin.muirhead@arc Cpn60]$ sbatch_id=$(sbatch < bbmap_cpn60_db_pct100.sh)
-(base) [kevin.muirhead@arc Cpn60]$ echo $sbatch_id
+`(base) [kevin.muirhead@arc Cpn60]$ sbatch_id=$(sbatch < bbmap_cpn60_db_pct100.sh)`
+`(base) [kevin.muirhead@arc Cpn60]$ echo $sbatch_id`
 Submitted batch job 16568241
 
 
+## Good practices for project setup
 
+1. Use consistent naming convention.
+2. Use consistent directory names for projects
+3. For shared projects, make sure all directories and files have correct permissions for the group to read write and execute.
 
 
 
